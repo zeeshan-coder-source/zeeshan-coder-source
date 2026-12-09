@@ -11,3 +11,5 @@ I'm a freelance frontend developer based in Karachi, Pakistan. I build websites 
 ## Starting a project
 
 What should a visitor be able to do on your website? That question is a good place to start. Share your goal, any existing site, and your target launch date so we can agree on a first version.
+
+[Message me on LinkedIn](https://www.linkedin.com/in/zeeshan-coder/) to discuss your project.
