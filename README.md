@@ -1,7 +1,13 @@
-# Hi, I'm Muhammad Zeeshan
+# Muhammad Zeeshan
 
-I'm a freelance web developer. I build websites and web apps for businesses, from a landing page that explains a service to a booking or enquiry flow that helps customers take the next step.
+I'm a freelance frontend developer based in Karachi, Pakistan. I build websites for small businesses that want to turn a visitor's interest into an enquiry or a booking.
 
-## Working with me
+## What I can build for you
 
-Have a project in mind? Tell me who will use it, what they need to do, and when you'd like to launch. A rough idea is enough to start. We can use that to agree on the scope of a first version.
+- **Service websites** that help customers understand what you offer, who it's for, and how to get in touch.
+- **Landing pages** built around one offer and one clear next step, whether that's requesting a quote or booking a call.
+- **Booking and enquiry forms** that work on a phone and collect the details you need to respond.
+
+## Starting a project
+
+What should a visitor be able to do on your website? That question is a good place to start. Share your goal, any existing site, and your target launch date so we can agree on a first version.
